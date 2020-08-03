@@ -1,4 +1,6 @@
-# River Runners API
+# River Runners API Routes
+
+*All Routes Describe API fetches to be utilized by a React/Redux framework*
 
 ### Splash and Login
 | Method    | URL                  | Description                                               |
