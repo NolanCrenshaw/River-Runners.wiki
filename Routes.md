@@ -18,7 +18,7 @@
 | **GET**   | `/users/:id`         | Populates Single User                                     |
 | **GET**   | `/users/:id/settings`| Creates User's Settings Form                              |
 | **PATCH** | `/users/:id`         | Submits User's Settings Form                              |
-| **DELETE**| `/users/:id`         | Destroys User                                             |
+| **DELETE**| `/users/:id`         | Destroys Single User                                      |
 
 ### Rivers
 | Method    | URL                  | Description                                               |
@@ -35,3 +35,21 @@
 | **POST**  | `/trips`             | Submits Trip Creation Form                                |
 | **GET**   | `/trips/:id/details` | Creates Trip Details Form                                 |
 | **PUT**   | `/trips/:id`         | Submits Trip Details Form                                 |
+
+### Crafts
+| Method    | URL                  | Description                                               |
+| :---      | :---                 | :---                                                      | 
+| **GET**   | `/crafts`            | Populates Crafts                                          |
+| **GET**   | `/crafts/:id`        | Populates Single Craft                                    |
+| **GET**   | `/crafts/create`     | Creates Craft Creation Form                               |
+| **POST**  | `/crafts`            | Submits Craft Creation Form                               |
+| **DELETE**| `/crafts/:id`        | Destroys Single Craft                                     |
+
+### Vehicles
+| Method    | URL                  | Description                                               |
+| :---      | :---                 | :---                                                      | 
+| **GET**   | `/vehicles`          | Populates Vehicles                                        |
+| **GET**   | `/vehicles/:id`      | Populates Single Vehicle                                  |
+| **GET**   | `/vehicles/create`   | Creates Vehicle Creation Form                             |
+| **POST**  | `/vehicles`          | Submits Vehicle Creation Form                             |
+| **DELETE**| `/vehicles/:id`      | Destroys Single Vehicle                                   |
