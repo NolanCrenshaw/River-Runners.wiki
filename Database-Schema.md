@@ -10,6 +10,7 @@ An initial draft of River Runners' database schema. This includes stretch goal c
 - Vehicle
 - Attendee
 - Roster
+- Trip
 
 ### Phase Two Tables:
 - Invite
