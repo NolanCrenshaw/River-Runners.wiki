@@ -3,18 +3,18 @@
 An initial draft of River Runners' database schema. This includes stretch goal components and will be phased in sections.
 
 ### Phase One Tables:
-- Sprite 
-- River
-- User
-- Craft
-- Vehicle
-- Attendee
-- Roster
-- Trip
-- Access
+- Sprites
+- Rivers
+- Users
+- Crafts
+- Vehicles
+- Attendees
+- Rosters
+- Trips
+- Accesses
 
 ### Phase Two Tables:
-- Invite
-- FriendList
-- Message
-- Comment
+- Invites
+- FriendLists
+- Messages
+- Comments
