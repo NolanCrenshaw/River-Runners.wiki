@@ -25,6 +25,7 @@
 | :---      | :---                 | :---                                                      | 
 | **GET**   | `/rivers`            | Populates Rivers                                          |
 | **GET**   | `/rivers/:id`        | Populates Single River                                    |
+| **GET**   | `/rivers/search/:val`| Returns Rivers by Search                                  |
 
 ### Trips
 | Method    | URL                  | Description                                               |
